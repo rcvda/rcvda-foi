@@ -46,13 +46,31 @@
 .rcvda-foi .band h3{font-size:18px;font-weight:800;color:var(--n-ink);display:flex;align-items:center;gap:8px;margin:0}
 .rcvda-foi .band h3 .vic{color:var(--n-accent);flex:0 0 auto}
 .rcvda-foi .band .rule{flex:1;height:1px;background:var(--n-line)}
-.rcvda-foi .scope{display:inline-flex;align-items:center;gap:7px;margin:0 0 14px;padding:6px 12px;background:var(--n-panel);border:1px solid var(--n-line);border-radius:10px;font-size:12px;color:var(--n-muted)}
-.rcvda-foi .scope i{width:11px;height:11px;border-radius:3px;background:var(--n-accent);flex:0 0 auto}
-.rcvda-foi .scope b{color:var(--n-ink);font-weight:700}
-.rcvda-foi .controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px}
+.rcvda-foi .filterbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--n-panel);border:1px solid var(--n-line);border-radius:12px;padding:12px 16px;margin:0 0 24px}
+.rcvda-foi .borchips{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.rcvda-foi .borchip{font:inherit;font-size:12px;font-weight:700;line-height:1;padding:.5em 1em;border-radius:10px;cursor:pointer;background:var(--n-panel);color:var(--n-ink);border:2px solid var(--cat,var(--n-accent))}
+.rcvda-foi .borchip:hover{background:color-mix(in srgb,var(--cat,var(--n-accent)) 22%,var(--n-panel))}
+.rcvda-foi .borchip.is-active{background:var(--cat,var(--n-accent));border-color:var(--cat,var(--n-accent));color:#fff}
+.rcvda-foi .borchip:focus-visible{outline:3px solid var(--n-accent);outline-offset:1px}
+.rcvda-foi .filterbar .yearsel-wrap{margin-left:auto}
 .rcvda-foi .yeartoggle{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:12px;font-weight:700;line-height:1;padding:7px 11px;border-radius:10px;cursor:pointer;background:var(--n-panel);color:var(--n-ink);border:1px solid var(--n-line)}
 .rcvda-foi .yeartoggle:hover{border-color:var(--n-accent)}
 .rcvda-foi .yeartoggle .vic:first-child{color:var(--n-accent);flex:none}
+.rcvda-foi .yeartoggle .vic:last-child{opacity:.6;transition:transform .15s}
+.rcvda-foi .yeartoggle-lab{font-variant-numeric:tabular-nums}
+.rcvda-foi .yearsel-wrap{position:relative}
+.rcvda-foi .yearsel-wrap.is-open .yeartoggle{border-color:var(--n-accent)}
+.rcvda-foi .yearsel-wrap.is-open .yeartoggle .vic:last-child{transform:rotate(180deg)}
+.rcvda-foi .yearpop{position:absolute;top:calc(100% + 8px);right:0;z-index:40;width:220px;max-width:84vw;display:none;background:var(--n-panel);border:1px solid var(--n-line);border-radius:12px;padding:10px;box-shadow:0 10px 30px rgba(14,31,64,.16)}
+.rcvda-foi .yearsel-wrap.is-open .yearpop{display:block}
+.rcvda-foi .yearpop-lab{font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--n-muted);margin:0 2px 6px}
+.rcvda-foi .yearmenu{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto;display:flex;flex-direction:column;gap:1px}
+.rcvda-foi .yearmenu li{margin:0}
+.rcvda-foi .yritem{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;font:inherit;font-size:13px;font-weight:600;line-height:1;padding:8px 10px;border-radius:8px;background:none;border:0;color:var(--n-ink);cursor:pointer;font-variant-numeric:tabular-nums}
+.rcvda-foi .yritem:hover{background:var(--n-bg)}
+.rcvda-foi .yritem.is-active{background:var(--n-accent);color:#fff}
+.rcvda-foi .yritem-tag{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+.rcvda-foi .yritem:focus-visible{outline:2px solid var(--n-accent);outline-offset:-2px}
 .rcvda-foi .flags{background:var(--n-panel);border:1px solid var(--n-line);border-left:3px solid var(--n-accent);border-radius:10px;padding:11px 14px;margin:0 0 4px;font-size:12px;color:var(--n-muted);line-height:1.5}
 .rcvda-foi .flags b{color:var(--n-ink)}
 .rcvda-foi .foitbl-wrap{overflow-x:auto}

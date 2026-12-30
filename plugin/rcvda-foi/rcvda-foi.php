@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       RCVDA FOI
  * Description:       Living dashboard of Freedom of Information activity across the Tees Valley authorities, via the [rcvda_foi] shortcode. KPI tiles and hand-built SVG charts — request volumes (FOI and EIR), response-time performance against the 20-working-day limit, outcomes, exemptions applied by FOIA section, and request themes — plus a searchable request index, read live from the public open-data repo over the jsDelivr CDN with automatic fallback to a bundled copy. This release covers Redcar & Cleveland. Data lives in rcvda/tees-valley-foi.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Author:            RCVDA
  * License:           MIT
  * Text Domain:       rcvda-foi
@@ -13,7 +13,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'RCVDA_FOI_VER', '0.1.0' );
+define( 'RCVDA_FOI_VER', '0.1.1' );
 define( 'RCVDA_FOI_URL', plugin_dir_url( __FILE__ ) );
 define( 'RCVDA_FOI_DIR', plugin_dir_path( __FILE__ ) );
 

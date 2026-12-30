@@ -175,11 +175,17 @@ function render(host,D){
 
   host.innerHTML=
     (host.getAttribute("data-title")?'<h1>'+gesc(host.getAttribute("data-title"))+'</h1>':'')+
-    '<div class="scope"><i></i>Scope: <b>'+gesc(area)+'</b> \u00b7 official council FOI logs</div>'+
     '<p class="lede">Freedom of Information activity at '+gesc(area)+', from the council\u2019s own published disclosure-and-performance logs. Volumes and response-time performance run 2018 onward; outcomes, exemptions and themes follow. 2018\u20132022 are calendar-year logs and 2023/24 onward financial-year logs \u2014 shown as two labelled eras, not spliced. Use the year selector for the single-year panels.</p>'+
-    '<div class="controls">'+
-      '<button type="button" class="yeartoggle" id="foi-yprev" title="Earlier year">'+vicon("calendar",16)+'Year: <span id="foi-ylab">'+gesc(yl)+'</span></button>'+
-      '<button type="button" class="yeartoggle" id="foi-ynext" title="Later year">'+vicon("chevron-down",14)+'Next year</button>'+
+    '<div class="filterbar">'+
+      '<div class="borchips" role="group" aria-label="Area">'+
+        '<button type="button" class="borchip is-active" data-value="RED" aria-pressed="true" style="--cat:#217887">'+gesc(area)+'</button>'+
+      '</div>'+
+      '<div class="yearsel-wrap">'+
+        '<button type="button" class="yeartoggle" aria-haspopup="listbox" aria-expanded="false" title="Choose year">'+vicon("calendar",16)+'<span class="yeartoggle-lab">'+gesc(yl)+(y===M.latest_index?" \u00b7 latest":"")+'</span>'+vicon("chevron-down",14)+'</button>'+
+        '<div class="yearpop" role="dialog" aria-label="Choose year"><div class="yearpop-lab">Year</div>'+
+          '<ul class="yearmenu" role="listbox">'+YRS.map(function(lab,i){return {lab:lab,i:i};}).reverse().map(function(o){var on=o.i===y;return '<li><button type="button" role="option" class="yritem'+(on?" is-active":"")+'" data-y="'+o.i+'" aria-selected="'+(on?"true":"false")+'">'+gesc(o.lab)+(o.i===M.latest_index?' <span class="yritem-tag">latest</span>':'')+'</button></li>';}).join("")+'</ul>'+
+        '</div>'+
+      '</div>'+
     '</div>'+
     '<div class="kpis">'+
       kpi("FOI requests received, "+gesc(yl),commas(foiY),"environmental (EIR): "+commas(eirY))+
@@ -236,9 +242,16 @@ function render(host,D){
 }
 
 function wireYear(host,M){
-  var prev=host.querySelector("#foi-yprev"),next=host.querySelector("#foi-ynext");
-  if(prev)prev.addEventListener("click",function(){if(host._yr>0){host._yr--;if(host._redraw)host._redraw();}});
-  if(next)next.addEventListener("click",function(){if(host._yr<M.years.length-1){host._yr++;if(host._redraw)host._redraw();}});
+  var wrap=host.querySelector(".yearsel-wrap");
+  if(!wrap)return;
+  var tog=wrap.querySelector(".yeartoggle");
+  wrap.addEventListener("click",function(e){
+    var yt=e.target.closest(".yeartoggle");
+    if(yt){e.stopPropagation();var open=wrap.classList.toggle("is-open");yt.setAttribute("aria-expanded",open?"true":"false");if(open){var a=wrap.querySelector(".yritem.is-active");if(a)a.scrollIntoView({block:"nearest"});}return;}
+    var it=e.target.closest(".yritem");
+    if(it){var yi=parseInt(it.getAttribute("data-y"),10);wrap.classList.remove("is-open");if(tog)tog.setAttribute("aria-expanded","false");if(!isNaN(yi)&&yi!==host._yr){host._yr=yi;if(host._redraw)host._redraw();}return;}
+  });
+  if(!host._yrDocBound){host._yrDocBound=true;document.addEventListener("click",function(e){var w=host.querySelector(".yearsel-wrap.is-open");if(w&&!w.contains(e.target)){w.classList.remove("is-open");var t=w.querySelector(".yeartoggle");if(t)t.setAttribute("aria-expanded","false");}});}
 }
 
 function wireTable(host,D,yl){
