@@ -1,0 +1,12 @@
+{
+  "title": "rcvda-foi — RCVDA Freedom of Information dashboard (WordPress plugin)",
+  "description": "WordPress plugin presenting RCVDA's Freedom of Information dashboard for the Tees Valley authorities (this release: Redcar & Cleveland): request volumes, response-time performance, outcomes, exemptions and themes, with a searchable request index. Reads the open dataset rcvda/tees-valley-foi. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    { "name": "Neal, Peter", "orcid": "0009-0005-8101-5785", "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)" }
+  ],
+  "keywords": ["Freedom of Information","FOI","transparency","Tees Valley","WordPress","dashboard"],
+  "communities": [ { "identifier": "rcvda" } ]
+}

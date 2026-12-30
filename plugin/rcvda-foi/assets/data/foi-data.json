@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "title": "Tees Valley FOI dashboard data",
+  "generated": "2026-12-30",
+  "scope": "Redcar & Cleveland only (official council logs). Other Tees Valley boroughs + a cross-council WhatDoTheyKnow core to be added when a mySociety data export is obtained.",
+  "source": "Redcar & Cleveland Borough Council — published FOI disclosure-and-performance logs (Open Government Licence v3.0).",
+  "method": "Per-request from the council's own logs: volumes = request rows (clipped to each log's true period by received date); performance = council 'Response within 20 days' flag; outcomes = council 'Response Type'; themes = keyword classification of subject; exemptions = council quarterly exemptions sheet (financial-year logs only).",
+  "era_break": "2018-2022 calendar-year logs; 2023/24 onward financial-year 'disclosure and performance' logs. Labelled as two eras, not spliced.",
+  "years": [
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023/24",
+   "2024/25",
+   "2025/26",
+   "2026/27 Q1"
+  ],
+  "latest_index": 8,
+  "areas": [
+   "RED"
+  ],
+  "borough_names": {
+   "RED": "Redcar & Cleveland"
+  },
+  "gss": {
+   "RED": "E06000003"
+  },
+  "flags": [
+   "EIR not comparable across the 2023 logging change: pre-2023 EIRs were largely logged within FOI (2019:27, 2021:17, 2022:7) then separated from 2023/24 (245, 341).",
+   "2018 EIR count (391) is anomalous — the 2018 EIR sheet has a different layout; treat with caution.",
+   "2022 'granted in part' is unusually high vs other years — likely a recording change that year.",
+   "2010-2017 not held (see Data/KNOWN-GAPS.md)."
+  ]
+ },
+ "volumes": {
+  "foi": {
+   "RED": [
+    1157,
+    1171,
+    890,
+    855,
+    911,
+    1194,
+    1040,
+    1068,
+    401
+   ]
+  },
+  "eir": {
+   "RED": [
+    391,
+    27,
+    20,
+    17,
+    7,
+    7,
+    245,
+    341,
+    99
+   ]
+  }
+ },
+ "performance": {
+  "within20_num": {
+   "RED": [
+    993,
+    1095,
+    681,
+    749,
+    729,
+    1061,
+    971,
+    980,
+    229
+   ]
+  },
+  "within20_den": {
+   "RED": [
+    1127,
+    1131,
+    875,
+    843,
+    886,
+    1189,
+    1015,
+    1045,
+    259
+   ]
+  }
+ },
+ "outcomes": {
+  "order": [
+   "Granted in full",
+   "Granted in part",
+   "Refused",
+   "Information not held",
+   "Other"
+  ],
+  "RED": {
+   "Granted in full": [
+    705,
+    815,
+    485,
+    588,
+    487,
+    854,
+    768,
+    760,
+    190
+   ],
+   "Granted in part": [
+    147,
+    29,
+    80,
+    77,
+    263,
+    119,
+    96,
+    117,
+    27
+   ],
+   "Refused": [
+    134,
+    167,
+    163,
+    94,
+    45,
+    73,
+    50,
+    75,
+    8
+   ],
+   "Information not held": [
+    97,
+    120,
+    76,
+    72,
+    91,
+    108,
+    101,
+    92,
+    34
+   ],
+   "Other": [
+    74,
+    40,
+    86,
+    24,
+    25,
+    40,
+    22,
+    14,
+    4
+   ]
+  }
+ },
+ "themes": {
+  "order": [
+   "Adult & children's social care",
+   "Children, families & SEND",
+   "Schools & education",
+   "Housing & homelessness",
+   "Business rates & finance",
+   "Planning & environment",
+   "Highways & transport",
+   "Staffing & workforce",
+   "Other / general"
+  ],
+  "RED": {
+   "Adult & children's social care": [
+    65,
+    64,
+    58,
+    39,
+    54,
+    45,
+    43,
+    62,
+    8
+   ],
+   "Children, families & SEND": [
+    34,
+    29,
+    12,
+    17,
+    25,
+    24,
+    42,
+    41,
+    14
+   ],
+   "Schools & education": [
+    56,
+    58,
+    30,
+    36,
+    33,
+    42,
+    48,
+    34,
+    11
+   ],
+   "Housing & homelessness": [
+    73,
+    56,
+    48,
+    40,
+    51,
+    71,
+    64,
+    59,
+    11
+   ],
+   "Business rates & finance": [
+    167,
+    146,
+    64,
+    71,
+    87,
+    64,
+    69,
+    57,
+    16
+   ],
+   "Planning & environment": [
+    55,
+    64,
+    43,
+    45,
+    48,
+    63,
+    20,
+    31,
+    5
+   ],
+   "Highways & transport": [
+    70,
+    54,
+    54,
+    44,
+    62,
+    62,
+    29,
+    33,
+    7
+   ],
+   "Staffing & workforce": [
+    32,
+    41,
+    25,
+    25,
+    31,
+    38,
+    38,
+    28,
+    5
+   ],
+   "Other / general": [
+    605,
+    659,
+    556,
+    538,
+    520,
+    785,
+    687,
+    723,
+    187
+   ]
+  }
+ },
+ "exemptions": {
+  "RED": {
+   "2023/24": {
+    "Section 21 — Information accessible by other means": 80,
+    "Section 22 — Information Intended for Future Publicat": 3,
+    "Section 31 — Law Enforcement": 21,
+    "Section 43 — Commercial Interest": 7
+   },
+   "2024/25": {
+    "Section 21 — Information accessible by other means": 125,
+    "Section 22 — Information Intended for Future Publicat": 2,
+    "Section 31 — Law Enforcement": 32,
+    "Section 38 — Health and Safety": 1,
+    "Section 41 — Information provided 'In Confidence'": 3,
+    "Section 42 — Legal Professional Privilege": 1,
+    "Section 43 — Commercial Interest": 14
+   },
+   "2025/26": {
+    "Section 21 — Information accessible by other means": 157,
+    "Section 22 — Information Intended for Future Publicat": 5,
+    "Section 31 — Law Enforcement": 40,
+    "Section 41 — Information provided 'In Confidence'": 7,
+    "Section 42 — Legal Professional Privilege": 4,
+    "Section 43 — Commercial Interest": 16
+   },
+   "2026/27 Q1": {
+    "Section 21 — Information accessible by other means": 54,
+    "Section 22 — Information Intended for Future Publicat": 7,
+    "Section 31 — Law Enforcement": 7,
+    "Section 33 — Audit Function": 12,
+    "Section 34 — Parliamentary Privilege": 13,
+    "Section 42 — Legal Professional Privilege": 1,
+    "Section 43 — Commercial Interest": 4
+   }
+  }
+ }
+}

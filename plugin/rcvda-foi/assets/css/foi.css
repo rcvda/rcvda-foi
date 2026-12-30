@@ -1,0 +1,80 @@
+/* RCVDA FOI dashboard — styles. Token-driven: consumes rcvda-base's --wp--preset--color--*
+   where present (tracks the estate's dark mode), with DESIGN.md fallbacks for standalone.
+   Redcar & Cleveland teal accent. */
+.rcvda-foi{
+  --n-ink: var(--wp--preset--color--contrast, #0e1f40);
+  --n-muted: var(--wp--preset--color--muted, #5a6b86);
+  --n-line: #d9e0ea;
+  --n-panel: #ffffff;
+  --n-bg: #eef1f5;
+  --n-tip-bg: #0e1f40; --n-tip-ink: #ffffff;
+  --n-accent: #217887;
+  color: var(--n-ink);
+  font-family: "Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased; line-height:1.4;
+}
+[data-theme="dark"] .rcvda-foi{
+  --n-ink:#e8eef6; --n-muted:#aebfd6; --n-line:#2a3647; --n-panel:#111b2b; --n-bg:#0a1322;
+  --n-tip-bg:#e8eef6; --n-tip-ink:#0a1322; --n-accent:#4FA3B2;
+}
+.rcvda-foi *{box-sizing:border-box}
+.rcvda-foi h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}
+.rcvda-foi .lede{color:var(--n-muted);font-size:14px;margin:0 0 14px}
+.rcvda-foi .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:4px 0}
+.rcvda-foi .kpi{background:var(--n-panel);border:1px solid var(--n-line);border-radius:12px;padding:12px 15px}
+.rcvda-foi .kpi .k{font-size:11px;color:var(--n-muted);text-transform:uppercase;letter-spacing:.04em}
+.rcvda-foi .kpi .v{font-size:25px;font-weight:700;letter-spacing:-.02em;margin-top:3px}
+.rcvda-foi .kpi .n{font-size:11.5px;color:var(--n-muted);margin-top:2px}
+.rcvda-foi .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px}
+.rcvda-foi .grid+.grid{margin-top:18px}
+.rcvda-foi .panel{background:var(--n-panel);border:1px solid var(--n-line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column}
+.rcvda-foi .panel.wide{grid-column:1/-1}
+.rcvda-foi .panel h3{margin:0 0 2px;font-size:15px}
+.rcvda-foi .panel .sub{color:var(--n-muted);font-size:12.5px;margin:0 0 10px;line-height:1.4;min-height:35px;flex:0 0 auto}
+.rcvda-foi .panel .chart-host{margin-top:auto}
+.rcvda-foi .panel .legend{min-height:30px;margin-top:11px}
+.rcvda-foi .panel .src{font-size:11px;color:var(--n-muted);margin-top:18px;line-height:1.35;border-top:1px solid var(--n-line);padding-top:10px}
+.rcvda-foi .src a{color:inherit;text-decoration:underline;text-decoration-color:var(--n-line);text-underline-offset:2px}
+.rcvda-foi .src a:hover{text-decoration-color:currentColor}
+.rcvda-foi .chart{width:100%;height:auto;display:block}
+.rcvda-foi .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--n-muted)}
+.rcvda-foi .legend .legitem{font:inherit;font-size:12px;color:var(--n-muted);background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:2px 3px;border-radius:5px}
+.rcvda-foi .legend .legitem:hover{text-decoration:underline}
+.rcvda-foi .legend .legitem.is-off{opacity:.4;text-decoration:line-through}
+.rcvda-foi .legend i{width:11px;height:11px;border-radius:3px;flex:0 0 auto}
+.rcvda-foi .band{display:flex;align-items:center;gap:10px;margin:28px 0 4px}
+.rcvda-foi .band h3{font-size:18px;font-weight:800;color:var(--n-ink);display:flex;align-items:center;gap:8px;margin:0}
+.rcvda-foi .band h3 .vic{color:var(--n-accent);flex:0 0 auto}
+.rcvda-foi .band .rule{flex:1;height:1px;background:var(--n-line)}
+.rcvda-foi .scope{display:inline-flex;align-items:center;gap:7px;margin:0 0 14px;padding:6px 12px;background:var(--n-panel);border:1px solid var(--n-line);border-radius:10px;font-size:12px;color:var(--n-muted)}
+.rcvda-foi .scope i{width:11px;height:11px;border-radius:3px;background:var(--n-accent);flex:0 0 auto}
+.rcvda-foi .scope b{color:var(--n-ink);font-weight:700}
+.rcvda-foi .controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px}
+.rcvda-foi .yeartoggle{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:12px;font-weight:700;line-height:1;padding:7px 11px;border-radius:10px;cursor:pointer;background:var(--n-panel);color:var(--n-ink);border:1px solid var(--n-line)}
+.rcvda-foi .yeartoggle:hover{border-color:var(--n-accent)}
+.rcvda-foi .yeartoggle .vic:first-child{color:var(--n-accent);flex:none}
+.rcvda-foi .flags{background:var(--n-panel);border:1px solid var(--n-line);border-left:3px solid var(--n-accent);border-radius:10px;padding:11px 14px;margin:0 0 4px;font-size:12px;color:var(--n-muted);line-height:1.5}
+.rcvda-foi .flags b{color:var(--n-ink)}
+.rcvda-foi .foitbl-wrap{overflow-x:auto}
+.rcvda-foi .foitbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.rcvda-foi .foitbl th,.rcvda-foi .foitbl td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--n-line);vertical-align:top}
+.rcvda-foi .foitbl th{color:var(--n-muted);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.03em;position:sticky;top:0;background:var(--n-panel)}
+.rcvda-foi .foitbl td.num,.rcvda-foi .foitbl th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rcvda-foi .foitbl .ok{color:#248000;font-weight:700}
+.rcvda-foi .foitbl .no{color:#d91e0d;font-weight:700}
+[data-theme="dark"] .rcvda-foi .foitbl .ok{color:#5AAE3A}
+[data-theme="dark"] .rcvda-foi .foitbl .no{color:#ef6a5a}
+.rcvda-foi .foifilter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.rcvda-foi .foifilter input,.rcvda-foi .foifilter select{font:inherit;font-size:13px;padding:7px 10px;border-radius:9px;border:1px solid var(--n-line);background:var(--n-panel);color:var(--n-ink)}
+.rcvda-foi .foifilter input{flex:1 1 240px}
+.rcvda-foi .foicount{font-size:11.5px;color:var(--n-muted);margin:0 0 6px}
+.rcvda-foi .foimore{font:inherit;font-size:12px;font-weight:600;margin-top:10px;padding:7px 12px;border-radius:9px;border:1px solid var(--n-line);background:var(--n-panel);color:var(--n-ink);cursor:pointer}
+.rcvda-foi .foimore:hover{border-color:var(--n-accent)}
+.rcvda-foi .foot{display:flex;gap:10px;align-items:flex-start;margin-top:22px;padding-top:14px;border-top:1px solid var(--n-line);font-size:12px;color:var(--n-muted);line-height:1.5}
+.rcvda-foi .foot .vic{color:var(--n-muted);flex:0 0 auto;margin-top:1px}
+.rcvda-foi .foot b{color:var(--n-ink)}
+.rcvda-foi .foot a{color:var(--n-accent);text-decoration:underline}
+.rcvda-foi .loading{color:var(--n-muted);font-size:13px;padding:20px}
+.foitip{position:fixed;pointer-events:none;z-index:99999;background:#0e1f40;color:#ffffff;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:6px 9px;font-size:12px;line-height:1.45;opacity:0;transition:opacity .08s;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+html[data-theme="dark"] .foitip{background:#e8eef6;color:#0a1322;border-color:rgba(0,0,0,.14)}
+@media (prefers-color-scheme:dark){html:not([data-theme]) .foitip{background:#e8eef6;color:#0a1322;border-color:rgba(0,0,0,.14)}}
