@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "rcvda-foi — RCVDA Freedom of Information dashboard (WordPress plugin)"
+version: "v0.1.2"
+date-released: "2026-12-31"
 type: software
 authors:
   - family-names: "Neal"
