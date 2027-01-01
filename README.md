@@ -1,5 +1,7 @@
 # rcvda-foi
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25853569.svg)](https://doi.org/10.5281/zenodo.25853569)
+
 WordPress plugin: RCVDA's Freedom of Information dashboard for the Tees Valley authorities, via the `[rcvda_foi]` shortcode. **This release covers Redcar & Cleveland.**
 
 It reads the live dataset from the open-data repo [`rcvda/tees-valley-foi`](https://github.com/rcvda/tees-valley-foi) over the jsDelivr CDN (`cdn.jsdelivr.net/gh/rcvda/tees-valley-foi@main/…`), with a copy bundled in `plugin/rcvda-foi/assets/data/` as a fallback.

@@ -9,6 +9,13 @@ authors:
     given-names: "Peter"
     orcid: "https://orcid.org/0009-0005-8101-5785"
     affiliation: "Redcar and Cleveland Voluntary Development Agency (RCVDA)"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25853569"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25853570"
+    description: "Version DOI (v0.1.2)"
 repository-code: "https://github.com/rcvda/rcvda-foi"
 license: MIT
 keywords:
